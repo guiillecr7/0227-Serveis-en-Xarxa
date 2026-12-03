@@ -65,7 +65,7 @@ Les captures d'evidència de cada tasca es guarden en una subcarpeta `Imatges` d
 | Tasca | Estat | Carpeta |
 |---|---|---|
 | AA1 – Teoria del servei de noms | Pendent | [AA1_Teoria_ServeiNoms](RA02/UD3_Serveis_de_Nom_DNS/AA1_Teoria_ServeiNoms/) |
-| AA2 – Comandes bàsiques DNS | Pendent | [AA2_Comandes_Basiques_DNS](RA02/UD3_Serveis_de_Nom_DNS/AA2_Comandes_Basiques_DNS/) |
+| AA2 – Comandes bàsiques DNS | En curs | [AA2_Comandes_Basiques_DNS](https://github.com/guiillecr7/0227-Serveis-en-Xarxa/tree/main/RA02/UD3_Serveis_de_Nom_DNS/AA2_Comandes_Basiques_DNS) |
 
 > Estats possibles: **Pendent**, **En curs**, **Lliurada**.
 
