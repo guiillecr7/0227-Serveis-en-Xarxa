@@ -73,18 +73,20 @@ Les captures d'evidència de cada tasca es guarden en una subcarpeta `Imatges` d
 
 ## Ús de la intel·ligència artificial
 
-He fet servir **Claude** (Anthropic) com a eina d'ajuda. Les converses completes (preguntes meves i respostes generades) estan desades com a PDF o captures llegibles.
+He fet servir **Claude** per organitzar el repositori i preparar documentació, i **ChatGPT** per revisar aquest apartat i preparar exemples de la pràctica de BIND9.
 
-### Converses que afecten el repositori en general
+### Converses del repositori
 
-| Ús | Eina | Conversa |
+| Eina | Per a què l'he fet servir | Conversa completa |
 |---|---|---|
-| Creació del `README.md` principal i definició de l'estructura del repositori | Claude | [IA/conversa_estructura_repositori.pdf](IA/conversa_estructura_repositori.pdf) |
+| Claude | Definir l'estructura per RA i UD i preparar el README principal. | Pendent d'adjuntar a `IA/`. |
+| ChatGPT | Revisar com declaro l'ús de la IA i comprovar els enllaços a les converses. | Pendent d'adjuntar a `IA/`. |
 
 ### Converses per activitat
 
-Les converses relacionades amb una tasca concreta es troben a la carpeta d'aquella tasca.
-
-| Tasca | Ús | Eina | Conversa |
+| Activitat | Eina | Per a què l'he fet servir | Conversa completa |
 |---|---|---|---|
-| Instal·lació d'Ubuntu Server | Elaboració del `README.md` de la tasca a partir del PDF de l'entrega i extracció de les captures | Claude | [Conversa](RA01/UD0_Ubuntu_Server/Tasca_Ubuntu_Server/IA/conversa_readme_tasca.pdf) |
+| [Instal·lació d'Ubuntu Server](RA01/UD0_Ubuntu_Server/Tasca_Ubuntu_Server/) | Claude | Preparar el README de l'activitat a partir del PDF de l'entrega i extreure'n les captures. | Pendent d'adjuntar a la carpeta de l'activitat. |
+| Pràctica de BIND9 | ChatGPT | Generar exemples de comandes, sortides de terminal i captures simulades per veure com documentar les comprovacions. Les evidències de l'entrega han de provenir de l'execució a les màquines virtuals. | Pendent d'adjuntar a la carpeta de l'activitat. |
+
+Quan una comanda vingui d'una eina d'IA o d'una font externa, a la pràctica cal indicar d'on surt, què comprova i quin resultat s'ha obtingut en executar-la. Per exemple, `named-checkzone` comprova el fitxer de zona abans de recarregar BIND9. Una consulta `dig` de tipus SOA a cada servidor permet comparar els números de sèrie i comprovar si el secundari ha rebut l'actualització.
