@@ -265,4 +265,4 @@ dig @192.168.2.23 -x 192.168.2.23
 
 He utilitzat **Claude (Anthropic)** per organitzar les captures de pantalla pròpies en l'estructura que demana la pràctica i per redactar el text d'explicació i les conclusions d'aquesta memòria. Les configuracions, les proves i les captures s'han fet als equips del laboratori. L'estat de la pràctica (apartat 8) reflecteix només el que es pot comprovar amb les captures aportades.
 
-*(Si has fet servir IA en altres parts, per exemple per resoldre errors de configuració, afegeix-ho aquí.)*
+
