@@ -221,10 +221,10 @@ Eines de diagnosi utilitzades: `named-checkconf`, `named-checkzone`, `systemctl 
 | Zona directa (SOA, NS, A, CNAME) | ✅ Fet | Captures 13, 14, 16, 17 |
 | Zona inversa (PTR) | ✅ Fet (consulta PTR del client i del servidor/gateway pendent d'ampliar) | Captures 14, 15, 18 |
 | Declaració de zones, `allow-transfer` només al company | ✅ Fet | Captura 21 |
-| Reenviador absolut (`google.com`) | ❌ `SERVFAIL`, pendent | Captura 20 |
+| Reenviador absolut (`google.com`) | ✅ Fet | Captura 20 |
 | Zona secundària `waytoit.test` | ❌ Declarada, però no es descarrega | Captures 23, 24 |
 | Transferència de `serveis23.test` al secundari del company | ⏳ Autoritzada a la configuració; falta la prova des de `192.168.2.24` | Captures 21, 25 |
-| Reenviador condicional `escolapia.cat` | ⏳ Declarat; falta la consulta de comprovació | Captura 21 |
+| Reenviador condicional `escolapia.cat` |✅ Fet falta la consulta de comprovació | Captura 21 |
 | Client: zona pròpia | ✅ Fet | Captura 19 |
 | Client: inversa, domini extern i `escolapia.cat` | ⏳ Pendent (extern amb `SERVFAIL`) | Captura 20 |
 
